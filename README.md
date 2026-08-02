@@ -22,8 +22,8 @@ The goal is to:
 * Allow the Private EC2 instances to access the Internet securely (using a NAT Gateway in VPC-01 and a NAT Instance in VPC-02).
 * Keep the private servers isolated from direct Internet access.
 
-Architecture
 
+![Architecture](Screenshots/VPC PEERING ARCHITECTURE.jpg)
 Services Used
 
 * Amazon VPC
